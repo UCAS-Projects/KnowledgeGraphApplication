@@ -1,0 +1,120 @@
+head_entity,relation,tail_entity
+TransE,发表于,NIPS2013
+TransE,提出者,Antoine Bordes
+TransE,提出者,Nicolas Usunier
+TransE,提出者,Alberto Garcia-Duran
+TransE,提出者,Jason Weston
+TransE,属于领域,知识表示学习
+TransE,核心思想,向量平移假设
+TransE,应用于,链接预测
+TransE,应用于,知识图谱补全
+TransE,应用于,实体对齐
+SimpleX,改进自,TransE
+SimpleX,发表于,顶会2025
+SimpleX,属于领域,知识表示学习
+SimpleX,核心思想,轻量化向量表示
+SimpleX,应用于,链接预测
+SimpleX,应用于,语义检索
+SimpleX,应用于,知识图谱补全
+SimpleX,优势,计算效率高
+SimpleX,优势,参数量少
+SimpleX,优势,复杂关系建模能力强
+TransR,改进自,TransE
+TransR,发表于,AAAI2015
+TransR,属于领域,知识表示学习
+TransH,改进自,TransE
+TransH,发表于,AAAI2014
+TransH,属于领域,知识表示学习
+RotatE,改进自,TransE
+RotatE,发表于,ICLR2019
+RotatE,属于领域,知识表示学习
+BERT,属于领域,自然语言处理
+BERT,提出者,Jacob Devlin
+BERT,发表于,NAACL2019
+BERT,应用于,文本表示
+知识图谱,包含技术,知识表示学习
+知识图谱,包含技术,知识推理
+知识图谱,包含技术,知识抽取
+知识图谱,包含技术,知识融合
+知识图谱,应用于,语义检索
+知识图谱,应用于,智能问答
+知识图谱,应用于,推荐系统
+学术文献检索,依赖,知识图谱
+学术文献检索,依赖,语义匹配
+学术文献检索,依赖,实体链接
+Antoine Bordes,隶属于,Facebook AI Research
+Antoine Bordes,研究方向,知识表示学习
+Jason Weston,隶属于,Facebook AI Research
+Jason Weston,研究方向,自然语言处理
+Jacob Devlin,隶属于,Google Research
+Jacob Devlin,研究方向,自然语言处理
+链接预测,属于任务,知识图谱补全
+实体对齐,属于任务,知识融合
+语义检索,属于任务,信息检索
+FB15k,用于评估,TransE
+FB15k,用于评估,TransR
+FB15k,用于评估,TransH
+WN18,用于评估,TransE
+WN18,用于评估,RotatE
+FB15k-237,用于评估,SimpleX
+FB15k-237,用于评估,RotatE
+WN18RR,用于评估,SimpleX
+WN18RR,用于评估,RotatE
+NIPS2013,属于会议,NeurIPS
+AAAI2015,属于会议,AAAI
+AAAI2014,属于会议,AAAI
+ICLR2019,属于会议,ICLR
+NAACL2019,属于会议,ACL
+Margin Loss,用于训练,TransE
+Margin Loss,用于训练,TransR
+对比损失,用于训练,SimpleX
+负采样,用于训练,TransE
+负采样,用于训练,SimpleX
+随机梯度下降,用于训练,TransE
+Adam优化器,用于训练,SimpleX
+向量平移假设,理论基础,TransE
+向量空间投影,理论基础,TransR
+超平面投影,理论基础,TransH
+旋转变换,理论基础,RotatE
+余弦相似度,用于,语义检索
+欧氏距离,用于,链接预测
+知识表示学习,子领域,人工智能
+知识推理,子领域,人工智能
+信息检索,子领域,人工智能
+论文推荐,依赖,知识图谱
+论文推荐,依赖,语义检索
+合作关系预测,依赖,知识图谱
+合作关系预测,属于任务,链接预测
+学术图谱构建,依赖,知识抽取
+学术图谱构建,依赖,实体链接
+学术图谱构建,应用于,学术文献检索
+TransE,局限性,无法建模一对多关系
+TransE,局限性,无法建模多对多关系
+TransE,局限性,无法建模自反关系
+SimpleX,解决,无法建模一对多关系
+SimpleX,解决,无法建模多对多关系
+SimpleX,技术特点,混合注意力机制
+SimpleX,技术特点,自适应权重分配
+SimpleX,技术特点,轻量化网络结构
+Facebook AI Research,简称,FAIR
+Google Research,所在国家,美国
+Facebook AI Research,所在国家,美国
+人工智能,包含方向,知识表示学习
+人工智能,包含方向,自然语言处理
+人工智能,包含方向,计算机视觉
+PyTorch,用于实现,TransE
+PyTorch,用于实现,SimpleX
+PyTorch,属于,深度学习框架
+TensorFlow,属于,深度学习框架
+学术文献知识图谱,实体类型,论文
+学术文献知识图谱,实体类型,作者
+学术文献知识图谱,实体类型,模型
+学术文献知识图谱,实体类型,研究任务
+学术文献知识图谱,实体类型,机构
+学术文献知识图谱,实体类型,数据集
+学术文献知识图谱,实体类型,会议
+学术文献知识图谱,关系类型,发表于
+学术文献知识图谱,关系类型,提出者
+学术文献知识图谱,关系类型,改进自
+学术文献知识图谱,关系类型,应用于
+学术文献知识图谱,关系类型,隶属于
